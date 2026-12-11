@@ -1,209 +1,64 @@
-html,
-body,
-div,
-span,
-object,
-iframe,
-h1,
-h2,
-h3,
-h4,
-h5,
-h6,
-p,
-blockquote,
-pre,
-acronym,
-abbr,
-address,
-cite,
-code,
-del,
-dfn,
-em,
-img,
-ins,
-kbd,
-q,
-samp,
-small,
-strong,
-sub,
-sup,
-var,
-b,
-i,
-dl,
-dt,
-dd,
-ol,
-ul,
-li,
-fieldset,
-form,
-label,
-legend,
-table,
-caption,
-tbody,
-tfoot,
-thead,
-tr,
-th,
-td,
-article,
-aside,
-canvas,
-details,
-figcaption,
-figure,
-footer,
-header,
-hgroup,
-menu,
-nav,
-section,
-summary,
-time,
-mark,
-audio,
-video {
-    font-size: 100%;
-    border: 0;
-    outline: 0;
-    vertical-align: baseline;
-    margin: 0;
-    padding: 0;
+
+
+:root {
+    --PrimaryNavBottomBorder: 1px solid rgba(0,0,0,0.25);
+    --PrimaryNavBackgroundColor: #1c1626;
+    --PageTitleColor: #abb69f;
+    --LinkColor: #abb69f;
+    --LinkHoverColor: #584d66;
+    --SecondaryNavBackgroundColor: #1c272e;
+    --SecondaryNavFullWidth: 400px;
+    --DefaultGreenColor: #bdd3a5;
 }
 
-article,
-aside,
-details,
-figcaption,
-figure,
-footer,
-header,
-hgroup,
-menu,
-nav,
-section {
-    display: block;
+*, html {
+    font-family: monospace, sans-serif;
 }
 
-ol,
-ul,
-menu,
-li {
-    list-style-position: outside;
+.sf-menu.DropdownMenuSubNavigator.sf-js-enabled.sf-arrows {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#MainContent {
+    background: none;
+}
+
+#ContentGrid {
+        background-image: url("https://remzyr.github.io/vs-jay-css/BACKGROUND_CONTENT.gif");
 }
 
 body {
-     background: url("https://remzyr.github.io/vs-jay-css/Background.png") fixed;
+    background-image: url("https://remzyr.github.io/vs-jay-css/Background.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
 }
 
-blockquote,
-q {
-    quotes: none;
+#SiteLogo {content: url("https://remzyr.github.io/vs-jay-css/Gamebanana_Logo.png");
+}
+#PageBackground {background-image: none !important;}
+#HeadlineBackground {display: none !important}
+#MainContent, #PageFooter {
+    background-color: #1b1621cf;
+    position: relative;
+    z-index: 1;
 }
 
-blockquote:before,
-blockquote:after,
-q:before,
-q:after {
-    content: none;
+
+#AlternateFileSourcesModule {
+    border: 2px solid white !important;
+    overflow: hidden;
+    background-clip: padding-box;
 }
 
-a {
-    font-size: 100%;
-    vertical-align: baseline;
-    background: #2b223800;
-    margin: 0;
-    padding: 0;
+#StudioModule, #Content, #StudioSubscriptionToggleModule {
+    display: none !important
 }
 
-table {
-    border-collapse: collapse;
-    border-spacing: 0;
+#SecondaryNav {
+    background-color: var(--PrimaryNavBackgroundColor);
+    border-bottom: var(--PrimaryNavBottomBorder);
 }
-
-input,
-select {
-    vertical-align: middle;
-}
-
-.clearfix:after {
-    content: ".";
-    display: block;
-    clear: both;
-    visibility: hidden;
-    line-height: 0;
-    height: 0;
-}
-
-.clearfix {
-    display: inline-block;
-}
-
-html[xmlns] .clearfix {
-    display: block;
-}
-
-* html .clearfix {
-    height: 1%;
-}
-
-input[type=radio] {
-    margin: 0;
-}
-
-:root {
-    --DefaultNanoFontSize: 0.5rem;
-    --DefaultMicroFontSize: 0.6rem;
-    --DefaultTinyFontSize: 0.7rem;
-    --DefaultMiniFontSize: 0.8rem;
-    --DefaultSmallFontSize: 0.9rem;
-    --DefaultMediumFontSize: 1rem;
-    --DefaultLargeFontSize: 1.25rem;
-    --DefaultXLargeFontSize: 1.5rem;
-    --DefaultXxLargeFontSize: 2rem;
-    --DefaultXxxLargeFontSize: 2.5rem;
-    --DefaultXxxxLargeFontSize: 3rem;
-    --DefaultXxxxxLargeFontSize: 4rem;
-    --DefaultTextFontFamily: "Open Sans", sans-serif;
-    --DefaultTechnicalFontFamily: "IBM Plex Mono", monospace;
-    --DefaultTextColor: #e2e2e2;
-    --DefaultBlueColor: #6CB1E1;
-    --DefaultRedColor: #FF4E4E;
-    --DefaultRedDarkColor: #701E24;
-    --DefaultGreenColor: #6EE16C;
-    --DefaultGreenDarkColor: #344734;
-    --DefaultPurpleColor: #FF5E9D;
-    --DefaultGreyColor: #999999;
-    --DefaultOrangeColor: #FF7238;
-    --DefaultYellowColor: #FFE033;
-    --StateLabelBackground: #3c4044;
-    --LinkColor: #abb69f;
-    --LinkHoverColor: #584d66;
-    --BodyBackground: #2B2238 url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAHElEQVQoU2NkIA5IMhKnjmFUId6AAgePJDFhCQDDFAEFiQDatQAAAABJRU5ErkJggg==);
-    --BodyWrapperBackground: #151d23 url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAHElEQVQoU2NkIA5IMhKnjmFUId6AAgePJDFhCQDDFAEFiQDatQAAAABJRU5ErkJggg==);
-    --VisibleHiddenColumnBackground: rgba(19, 26, 32, 0.9) url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAHElEQVQoU2NkIA5IMhKnjmFUId6AAgePJDFhCQDDFAEFiQDatQAAAABJRU5ErkJggg==);
-    --NavPaneBackgroundColor: #0e1317;
-    --PrimaryNavBottomBorder: 1px solid rgba(0, 0, 0, 0.25);
-    --PrimaryNavBackgroundColor: #1c272e;
-    --PrimaryNavHeight: 60px;
-    --PrimaryNavFontSize: 1em;
-    --SecondaryNavBackgroundColor: #1c272e;
-    --SecondaryNavFullWidth: 400px;
-    --SecondaryNavSmallIconOuterWidth: 36px;
-    --SecondaryNavRegularIconOuterWidth: 52px;
-    --NavControlsHeight: 1.5em;
-    --NavUpdatesIndicatorColor: #6CB1E1;
-    --NavPaneTitleFontFamily: "Open Sans", sans-serif;
-    --NavPaneTitleFontSize: 1.5em;
-    --PageTitleFontSize: 3em;
-    --PageTitleFontSize800: 2.5em;
-    --PageTitleFontSize600: 2em;
-    --PageTitleFontSize400: 1.5em;
-    --PageTitleColor: #abb69f;
-    --PageDescriptionFontSize: 1rem;
-    --BreadcrumbFontSize: 0.8em;}
